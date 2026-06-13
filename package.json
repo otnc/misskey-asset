@@ -1,0 +1,27 @@
+{
+  "name": "misskey-asset",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "png": "node scripts/jpg-to-png.js",
+    "maskable": "node scripts/maskable-icon.js",
+    "svg": "node scripts/render-svg.js",
+    "preview": "node scripts/preview.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "^11.1.2",
+      "onFail": "download"
+    }
+  },
+  "type": "module",
+  "dependencies": {
+    "sharp": "^0.35.1"
+  }
+}

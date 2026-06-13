@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#171a24"/>
+      <stop offset="0.5" stop-color="#1c2030"/>
+      <stop offset="1" stop-color="#221b38"/>
+    </linearGradient>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="160"/>
+    </filter>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#bg)"/>
+  <g filter="url(#blur)" opacity="0.35">
+    <circle cx="300" cy="220" r="320" fill="#6366f1"/>
+    <circle cx="1650" cy="900" r="360" fill="#a855f7"/>
+    <circle cx="1500" cy="180" r="240" fill="#2dd4bf"/>
+  </g>
+  <g fill="#ffffff" opacity="0.05">
+    <circle cx="960" cy="540" r="3"/>
+    <circle cx="500" cy="800" r="3"/>
+    <circle cx="1400" cy="500" r="3"/>
+    <circle cx="1100" cy="900" r="3"/>
+    <circle cx="700" cy="300" r="3"/>
+  </g>
+</svg>
